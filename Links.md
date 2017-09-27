@@ -1,1 +1,1 @@
-Welcome to the Entrevistas wiki!
+[[Google|www.google.com]]
