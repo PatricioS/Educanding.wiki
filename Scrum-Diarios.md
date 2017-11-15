@@ -14,3 +14,7 @@ Se trabajo en la vista de la pagina , usamos una plantilla para tener una linea 
 -...........................
 Dia 13/11/2017 
 Se trabajo en la gema devise y como poder usarla para la historia de usuario del Registro y cuando usuario quiere loguearse ,tuvimos algunos problemas en tratar de entender como se usaba la gema y poder aprovecharla .Se va querer tratar de avanzar en el proyecto con las historias de usuario de Registro y una vez completada Iniciar Sesion y Cerrar Sesion. 
+
+
+Dia 14/11/2017
+Se dio por finalizado las historias de usuario del Registro , Iniciar Sesion y Cerrar Sesion ;tuvimos algunos conflictos con las vistas que no coincidian en la pagina  y ahora se va a trabajar en las proximas historias de usuario que son el Crear Pregunta , Ver Pregunta y Ver Listado de Preguntas.
