@@ -18,3 +18,7 @@ Se trabajo en la gema devise y como poder usarla para la historia de usuario del
 
 Dia 14/11/2017
 Se dio por finalizado las historias de usuario del Registro , Iniciar Sesion y Cerrar Sesion ;tuvimos algunos conflictos con las vistas que no coincidian en la pagina  y ahora se va a trabajar en las proximas historias de usuario que son el Crear Pregunta , Ver Pregunta y Ver Listado de Preguntas.
+
+Dia 15/11/2017
+Se concreto la funcionabilidad del Crear Pregunta , Ver y el Listado ; tuvimos que complementar haciendo con un scaffold para que nos creara ciertas funcionabilidades y nosotros lo adaptamos a lo que se necesitabamos.
+en el dia 16/11 se terminaran las historias de usuario de Responder a un Post , Comentar una Pregunta y una Respuesta . Luego se subira a heroku y nos quedara pendiente la historia de usuario Votar 
