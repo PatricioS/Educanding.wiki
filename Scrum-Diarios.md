@@ -20,3 +20,7 @@ en el dia 16/11 se terminaran la historias de usuario de Responder a un Post y l
 .............................................................................................................................................................................
 Dia 16/11/2017
 Se realizo las historia de usuario de Responder un Post y se subio a Heroku.Tuvimos problemas en poner el dominio del host y subir la pagina ala web.
+
+----------------------------------------------------------------------------------------------------------------------
+Dia 21/11/2017 
+Se realizo una mejora en la vista de las preguntas y respuestas, y se comenzo a trabajar en la parte de comentarios.
