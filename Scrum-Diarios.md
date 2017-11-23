@@ -24,3 +24,6 @@ Se realizo las historia de usuario de Responder un Post y se subio a Heroku.Tuvi
 ----------------------------------------------------------------------------------------------------------------------
 Dia 21/11/2017 
 Se realizo una mejora en la vista de las preguntas y respuestas, y se comenzo a trabajar en la parte de comentarios.
+----------------------------------------------------------------------------------------------------------------------
+Dia 22/11/2017
+Se solucionaron problemas que se presentabane en el registro como el guardado de los parametros adicionales (nombre, apellido, facultad, puntaje) y la funcionalidad del campo de Nombre y Apellido que debian contener datos. Adenmas se solucionó un error en el inicio de la pagina en el cual no mostraba la imagen en la barra de navegación.
