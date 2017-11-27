@@ -18,6 +18,7 @@ Dia 15/11/2017
 Se concreto la funcionabilidad del Crear Pregunta , Ver y el Listado ; tuvimos que complementar haciendo con un scaffold para que nos creara ciertas funcionabilidades y nosotros lo adaptamos a lo que se necesitabamos.Tuvimos problemas en el alineamiento de formularios .
 en el dia 16/11 se terminaran la historias de usuario de Responder a un Post y luego se subira a heroku y nos quedaran pendientes las historias de usuario : Comentar una Pregunta, una Respuesta y Votar.
 .............................................................................................................................................................................
+
 Dia 16/11/2017
 Se realizo las historia de usuario de Responder un Post y se subio a Heroku.Tuvimos problemas en poner el dominio del host y subir la pagina ala web.
 
@@ -27,3 +28,10 @@ Se realizo una mejora en la vista de las preguntas y respuestas, y se comenzo a 
 ------------------------------------------------------------------------
 Dia 22/11/2017
 Se solucionaron problemas que se presentabane en el registro como el guardado de los parametros adicionales (nombre, apellido, facultad, puntaje) y la funcionalidad del campo de Nombre y Apellido que debian contener datos. Adenmas se solucionó un error en el inicio de la pagina en el cual no mostraba la imagen en la barra de navegación.
+Se tuvo un problema en el cual se trabajaba con SQLITE en el Localhost:3000 y POSTGRES en la app de Heroku, el cual se soluciono trabajando con Postgres en ambos lados.
+------------------------------------------------------------------------
+Dia 26/11/2017
+Se realizo la implementacion de la funcionalidad del Comentar Pregunta y el Comentar Respuesta. Se tuvo un problema con las rutas y con los parametros de las funcionalidades.
+------------------------------------------------------------------------
+Dia 27/11/2017
+Se implemento la funcionalidad de Votar Pregunta, Respuesta y comentarios; y se tuvo un problema con las referencias de los votos con los usuarios que ya hayan votado. 
