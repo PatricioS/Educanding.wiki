@@ -39,3 +39,7 @@ Se realizo la implementacion de la funcionalidad del Comentar Pregunta y el Come
 Dia 27/11/2017
 Se implemento la funcionalidad de Votar Pregunta, Respuesta y comentarios; y se tuvo un problema con las referencias de los votos con los usuarios que ya hayan votado. 
 .............................................................................................................................................................................
+
+Dia 29/11/2017
+Se implemento la funcionalidad de añadir etiquetas predefinidas a las preguntas, junto con la posibilidad de filtrar aquellas preguntas que contengan dichas etiquetas. Se tuvo un problema en cuanto a la creacion de la pregunta cuando no se seleccionaba ninguna etiqueta pero se pudo resolver.
+.............................................................................................................................................................................
