@@ -43,3 +43,7 @@ Se implemento la funcionalidad de Votar Pregunta, Respuesta y comentarios; y se 
 Dia 29/11/2017
 Se implemento la funcionalidad de añadir etiquetas predefinidas a las preguntas, junto con la posibilidad de filtrar aquellas preguntas que contengan dichas etiquetas. Se tuvo un problema en cuanto a la creacion de la pregunta cuando no se seleccionaba ninguna etiqueta pero se pudo resolver.
 .............................................................................................................................................................................
+
+Día 2/12/2017
+Se realizo la implementación de editar de una pregunta, se agrego también visitas a la pregunta y ahora se muestra el numero de visitas en la vista de la pregunta. Hubo problemas con editar una pregunta, esto era por cuestion de que el editar involucraba poder seleccionar otras etiquetas, y esto era la parte sensible donde el software necesitaba mayor atención para no dar error ya que requiere las validaciones de estas etiquetas.
+.............................................................................................................................................................................
