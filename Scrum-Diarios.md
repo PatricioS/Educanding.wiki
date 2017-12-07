@@ -47,3 +47,7 @@ Se implemento la funcionalidad de añadir etiquetas predefinidas a las preguntas
 Día 2/12/2017
 Se realizo la implementación de editar de una pregunta, se agrego también visitas a la pregunta y ahora se muestra el numero de visitas en la vista de la pregunta. Hubo problemas con editar una pregunta, esto era por cuestion de que el editar involucraba poder seleccionar otras etiquetas, y esto era la parte sensible donde el software necesitaba mayor atención para no dar error ya que requiere las validaciones de estas etiquetas.
 .............................................................................................................................................................................
+
+Dia 6/12/2017
+Se implemento el Ver Perfil, se finalizo eliminar pregunta respuesta y comentario, el problema que se tuvo con Ver Perfil, fue que este involucraba a la gema divise, se tuvieron que realizar cambios adicionales a los acostumbrados para que Ver Perfil funcione de manera correcta
+.............................................................................................................................................................................
