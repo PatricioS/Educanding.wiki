@@ -51,3 +51,7 @@ Se realizo la implementación de editar de una pregunta, se agrego también visi
 Dia 6/12/2017
 Se implemento el Ver Perfil, se finalizo eliminar pregunta respuesta y comentario, el problema que se tuvo con Ver Perfil, fue que este involucraba a la gema divise, se tuvieron que realizar cambios adicionales a los acostumbrados para que Ver Perfil funcione de manera correcta
 .............................................................................................................................................................................
+
+Dia 7/12/2017
+Se mejoraron varias vistas, ahora la facultad esta bien referenciada por los usuarios y preguntas, ahora si un usuario no tiene una facultad, cuando realice una pregunta , se le pedirá que escoja entre las facultades existentes. Lo próximo a realizar serán los permisos y cambio de facultad en el usuario. Se tuvieron problemas con referencia del usuario a la facultad, por el tema que se uso la gema Devise para realizar el usuario, se tuvo que entender como trabajaba esta gema y como hacer para agregar dicha referencia
+.............................................................................................................................................................................
