@@ -49,9 +49,13 @@ Se realizo la implementación de editar de una pregunta, se agrego también visi
 .............................................................................................................................................................................
 
 Dia 6/12/2017
-Se implemento el Ver Perfil, se finalizo eliminar pregunta respuesta y comentario, el problema que se tuvo con Ver Perfil, fue que este involucraba a la gema divise, se tuvieron que realizar cambios adicionales a los acostumbrados para que Ver Perfil funcione de manera correcta
+Se implemento el Ver Perfil, se finalizo eliminar pregunta respuesta y comentario, el problema que se tuvo con Ver Perfil, fue que este involucraba a la gema divise, se tuvieron que realizar cambios adicionales a los acostumbrados para que Ver Perfil funcione de manera correcta.
 .............................................................................................................................................................................
 
-Dia 7/12/2017
-Se mejoraron varias vistas, ahora la facultad esta bien referenciada por los usuarios y preguntas, ahora si un usuario no tiene una facultad, cuando realice una pregunta , se le pedirá que escoja entre las facultades existentes. Lo próximo a realizar serán los permisos y cambio de facultad en el usuario. Se tuvieron problemas con referencia del usuario a la facultad, por el tema que se uso la gema Devise para realizar el usuario, se tuvo que entender como trabajaba esta gema y como hacer para agregar dicha referencia
+Día 7/12/2017
+Se mejoraron varias vistas, ahora la facultad esta bien referenciada por los usuarios y preguntas, ahora si un usuario no tiene una facultad, cuando realice una pregunta , se le pedirá que escoja entre las facultades existentes. Lo próximo a realizar serán los permisos y cambio de facultad en el usuario. Se tuvieron problemas con referencia del usuario a la facultad, por el tema que se uso la gema Devise para realizar el usuario, se tuvo que entender como trabajaba esta gema y como hacer para agregar dicha referencia.
+.............................................................................................................................................................................
+
+Día 8/12/2017
+Se implemento el borrado lógico de etiquetas pedido por el cliente, ahora las etiquetas que se hayan borrado pero aun tengan preguntas se mostraran de color rojo, también se finalizo la funcionalidad "editar" el usuario, ahora el usuario podrá cambiar sus datos personales incluyendo la facultad, también podrá cambiar su contraseña. Se tuvo nuevamente problemas con el usuario por el mismo inconveniente que tuvimos anteriormente, el usuario involucra la gema Devise, se investigo sobre el tema y se pudo completar con éxito la funcionalidad editar el usuario.
 .............................................................................................................................................................................
