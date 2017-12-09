@@ -59,3 +59,7 @@ Se mejoraron varias vistas, ahora la facultad esta bien referenciada por los usu
 Día 8/12/2017
 Se implemento el borrado lógico de etiquetas pedido por el cliente, ahora las etiquetas que se hayan borrado pero aun tengan preguntas se mostraran de color rojo, también se finalizo la funcionalidad "editar" el usuario, ahora el usuario podrá cambiar sus datos personales incluyendo la facultad, también podrá cambiar su contraseña. Se tuvo nuevamente problemas con el usuario por el mismo inconveniente que tuvimos anteriormente, el usuario involucra la gema Devise, se investigo sobre el tema y se pudo completar con éxito la funcionalidad editar el usuario.
 .............................................................................................................................................................................
+
+Día 9/12/2017
+Se realizaron los permisos con respecto a la tabla de funcionalidades, la búsqueda de preguntas, la elección de mejor respuesta por parte del que realizo la pregunta, ver preguntas con menos respuestas y ver facultades con mas preguntas. Lo siguiente a realizar sera trabajar en la vista para tener una mejor interfaz. Se tuvieron problemas al realizar la búsqueda de preguntas ya que no se sabia como hacerlo en primera instancia, se tuvo que investigar sobre el tema.
+.............................................................................................................................................................................
