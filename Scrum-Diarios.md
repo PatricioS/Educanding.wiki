@@ -63,3 +63,7 @@ Se implemento el borrado lógico de etiquetas pedido por el cliente, ahora las e
 Día 9/12/2017
 Se realizaron los permisos con respecto a la tabla de funcionalidades, la búsqueda de preguntas, la elección de mejor respuesta por parte del que realizo la pregunta, ver preguntas con menos respuestas y ver facultades con mas preguntas. Lo siguiente a realizar sera trabajar en la vista para tener una mejor interfaz. Se tuvieron problemas al realizar la búsqueda de preguntas ya que no se sabia como hacerlo en primera instancia, se tuvo que investigar sobre el tema.
 .............................................................................................................................................................................
+
+Día 12/12/2017
+Se mejoraron las vistas, se adhirió mas información a la vista, se preguntaron dudas con respecto a varias funcionalidades al cliente y se corrigieron varias implementaciones que se habían entendido de forma errónea. Se harán tests de funcionamientos del software para detectar posibles errores, si surge alguna duda del funcionamiento del software se preguntara al cliente.
+.............................................................................................................................................................................
